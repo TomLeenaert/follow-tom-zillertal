@@ -1,8 +1,8 @@
 // Offline first: everything the app needs is cached on the first visit, so it works on the mountain without signal.
-// 1797176189731 changes with every build; a new build gets a new cache and the old one is removed.
+// 1797176412017 changes with every build; a new build gets a new cache and the old one is removed.
 // The sites of the other ski areas share this origin (tomleenaert.github.io), so only this area's caches are touched.
 const PREFIX = 'follow-tom-zillertal-';
-const CACHE = PREFIX + '1797176189731';
+const CACHE = PREFIX + '1797176412017';
 // the Arlberg site's caches from before the split were called follow-tom-<version>
 const LEGACY = 'no' === 'yes';
 const FILES = [
