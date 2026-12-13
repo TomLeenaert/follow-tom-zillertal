@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="512" height="512">
+  <!-- The Android launcher icon (app/src/main/res/drawable/ic_launcher_*.xml) as SVG: own design, no brand logos. -->
+  <defs>
+    <linearGradient id="sky" x1="54" y1="0" x2="54" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#D6E9F8"/><stop offset=".5" stop-color="#EEF5FC"/><stop offset="1" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="shell" x1="40" y1="28" x2="70" y2="70" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3D63E0"/><stop offset=".5" stop-color="#2343B8"/><stop offset="1" stop-color="#14277A"/>
+    </linearGradient>
+    <linearGradient id="band" x1="45" y1="30" x2="63" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F4F6F9"/><stop offset=".5" stop-color="#B9C2CD"/><stop offset="1" stop-color="#E3E8EE"/>
+    </linearGradient>
+    <linearGradient id="lens" x1="54" y1="49" x2="54" y2="63" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFC93C"/><stop offset=".5" stop-color="#FF6A3D"/><stop offset="1" stop-color="#7A3FD6"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#sky)" d="M0,0h108v108h-108z"/>
+  <path fill="#B9CCDF" d="M0,78 L16,58 L26,68 L40,50 L54,66 L68,48 L82,64 L94,54 L108,70 L108,108 L0,108 Z"/>
+  <path fill="#FFFFFF" d="M40,50 L35,57 L39,56 L42,59 L45,56 Z M68,48 L63,55 L67,54 L70,57 L73,54 Z M16,58 L12,63 L16,62 L19,64 Z M94,54 L90,59 L94,58 L97,60 Z"/>
+  <path fill="#9CC3E6" d="M28,30m-1.6,0a1.6,1.6 0,1 1,3.2 0a1.6,1.6 0,1 1,-3.2 0 M82,26m-1.3,0a1.3,1.3 0,1 1,2.6 0a1.3,1.3 0,1 1,-2.6 0 M86,42m-1.8,0a1.8,1.8 0,1 1,3.6 0a1.8,1.8 0,1 1,-3.6 0 M22,46m-1.2,0a1.2,1.2 0,1 1,2.4 0a1.2,1.2 0,1 1,-2.4 0 M36,22m-1,0a1,1 0,1 1,2 0a1,1 0,1 1,-2 0"/>
+  <g transform="translate(0,1) translate(54,60) scale(0.84) translate(-54,-60)">
+    <path fill="#10202E" d="M26,108 C26,90 38,80 54,80 C70,80 82,90 82,108 Z"/>
+    <path fill="#1D6FE3" d="M38,84 C44,80 64,80 70,84 L68,92 C62,88 46,88 40,92 Z"/>
+    <path fill="none" stroke="#FFE500" stroke-width="2.4" stroke-linecap="round" d="M54,88 L54,108"/>
+    <path fill="#F4C7A1" d="M54,64m-16,0a16,17 0,1 1,32 0a16,17 0,1 1,-32 0"/>
+    <path fill="#F0706A" fill-opacity=".4" d="M43,70m-3.6,0a3.6,2.8 0,1 1,7.2 0a3.6,2.8 0,1 1,-7.2 0 M65,70m-3.6,0a3.6,2.8 0,1 1,7.2 0a3.6,2.8 0,1 1,-7.2 0"/>
+    <path fill="#E5A57F" d="M54,66m-2.6,0a2.6,2.2 0,1 1,5.2 0a2.6,2.2 0,1 1,-5.2 0"/>
+    <path fill="#10202E" d="M46,72 C49,79 59,79 62,72 C58,74.5 50,74.5 46,72 Z"/>
+    <path fill="#FFFFFF" d="M48.4,73.2 C51,74.4 57,74.4 59.6,73.2 L59,74.6 C56,75.6 52,75.6 49,74.6 Z"/>
+    <path fill="url(#shell)" d="M31,70 C28,44 38,26 54,26 C70,26 80,44 77,70 L70,70 C70,56 64,50 54,50 C44,50 38,56 38,70 Z"/>
+    <path fill="#000000" fill-opacity=".2" d="M66,29 C75,36 79,50 77,70 L70,70 C71,56 70,44 66,29 Z"/>
+    <path fill="none" stroke="#FFFFFF" stroke-opacity=".6" stroke-width="3" stroke-linecap="round" d="M37,44 C38,37 42,32 47,30"/>
+    <path fill="#E8202A" d="M45.2,27.4 C47,26.8 48.6,26.5 50,26.3 L49,47 L42.4,47 Z"/>
+    <path fill="#FFCC00" d="M58,26.3 C59.4,26.5 61,26.8 62.8,27.4 L65.6,47 L59,47 Z"/>
+    <path fill="url(#band)" d="M47.4,26.8 C51.6,25.9 56.4,25.9 60.6,26.8 L63.4,47 L44.6,47 Z"/>
+    <path fill="none" stroke="#FFFFFF" stroke-opacity=".7" stroke-width="1.6" stroke-linecap="round" d="M50,30 L49,44"/>
+    <path fill="#10202E" d="M31,52 L77,52 L77,60 L31,60 Z"/>
+    <path fill="#10202E" d="M40,46 L68,46 C73,46 76,49 76,54 L76,58 C76,63 73,66 68,66 L60,66 L54,62 L48,66 L40,66 C35,66 32,63 32,58 L32,54 C32,49 35,46 40,46 Z"/>
+    <path fill="url(#lens)" d="M41,49 L67,49 C71,49 73,51 73,55 L73,57.5 C73,61 71,63 67,63 L60.5,63 L54,59 L47.5,63 L41,63 C37,63 35,61 35,57.5 L35,55 C35,51 37,49 41,49 Z"/>
+    <path fill="#FFFFFF" fill-opacity=".7" d="M37,59 L43,53 L47,57 L52,51.5 L58,58 L62,54 L71,61 L67,63 L60.5,63 L54,59 L47.5,63 L41,63 C38.5,63 37.3,61.5 37,59 Z"/>
+    <path fill="#FFFFFF" fill-opacity=".9" d="M39,51.5 L45,51.5 L41,55.5 L37.5,55.5 Z"/>
+  </g>
+</svg>
